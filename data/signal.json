@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "signal": "매도·방어",
   "reason": "QQQ 종가가 SMA175 이하",
-  "qqq": 644.16,
-  "sma": 697.12,
-  "rsi": 42.5,
-  "vix": 23.3,
-  "sma_gap_pct": -7.6,
+  "qqq": 649.73,
+  "sma": 697.65,
+  "rsi": 44.5,
+  "vix": 21.8,
+  "sma_gap_pct": -6.87,
   "tqqq_pct": 0,
   "qld_pct": 30,
   "cash_pct": 70,
   "targets": {
     "TQQQ": {
-      "price": 47.02,
-      "entry": 47.02,
-      "stop": 38.31,
-      "target1": 55.73,
-      "target2": 64.43,
-      "atr": 4.35,
-      "target1_pct": 18.52,
-      "stop_pct": 18.52
+      "price": 48.19,
+      "entry": 48.19,
+      "stop": 39.85,
+      "target1": 56.53,
+      "target2": 64.87,
+      "atr": 4.17,
+      "target1_pct": 17.3,
+      "stop_pct": 17.3
     },
     "QLD": {
-      "price": 70.08,
-      "entry": 70.08,
-      "stop": 61.87,
-      "target1": 78.29,
-      "target2": 86.51,
-      "atr": 4.11,
-      "target1_pct": 11.72,
-      "stop_pct": 11.72
+      "price": 71.29,
+      "entry": 71.29,
+      "stop": 63.41,
+      "target1": 79.17,
+      "target2": 87.05,
+      "atr": 3.94,
+      "target1_pct": 11.05,
+      "stop_pct": 11.05
     },
     "QQQ": {
-      "price": 644.16,
-      "entry": 644.16,
-      "stop": 607.55,
-      "target1": 680.77,
-      "target2": 717.38,
-      "atr": 18.3,
-      "target1_pct": 5.68,
-      "stop_pct": 5.68
+      "price": 649.73,
+      "entry": 649.73,
+      "stop": 614.56,
+      "target1": 684.9,
+      "target2": 720.06,
+      "atr": 17.58,
+      "target1_pct": 5.41,
+      "stop_pct": 5.41
     }
   }
 }

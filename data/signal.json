@@ -5,7 +5,7 @@
   "qqq": 677.99,
   "sma": 699.24,
   "rsi": 56.5,
-  "vix": 17.0,
+  "vix": 17.4,
   "sma_gap_pct": -3.04,
   "tqqq_pct": 0,
   "qld_pct": 30,
@@ -14,22 +14,22 @@
     "TQQQ": {
       "price": 54.19,
       "entry": 54.19,
-      "stop": 46.39,
-      "target1": 61.99,
-      "target2": 69.79,
-      "atr": 3.9,
-      "target1_pct": 14.4,
-      "stop_pct": 14.4
+      "stop": 46.38,
+      "target1": 62.0,
+      "target2": 69.81,
+      "atr": 3.91,
+      "target1_pct": 14.42,
+      "stop_pct": 14.42
     },
     "QLD": {
       "price": 77.42,
       "entry": 77.42,
       "stop": 69.86,
       "target1": 84.98,
-      "target2": 92.53,
+      "target2": 92.55,
       "atr": 3.78,
-      "target1_pct": 9.76,
-      "stop_pct": 9.76
+      "target1_pct": 9.77,
+      "stop_pct": 9.77
     },
     "QQQ": {
       "price": 677.99,
